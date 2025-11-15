@@ -1,0 +1,54 @@
+{
+  "student": [
+    {
+      "id": "2",
+      "name": "Priya Singh",
+      "age": 22,
+      "email": "priya.singh@example.com",
+      "course": "Information Technology",
+      "grade": "B+"
+    },
+    {
+      "id": "3",
+      "name": "Rahul Verma",
+      "age": 19,
+      "email": "rahul.verma@example.com",
+      "course": "Mechanical Engineering",
+      "grade": "A-"
+    },
+    {
+      "id": "4",
+      "name": "Sneha Patel",
+      "age": 21,
+      "email": "sneha.patel@example.com",
+      "course": "Electronics",
+      "grade": "B"
+    },
+    {
+      "id": "51a0",
+      "name": "AMAN",
+      "age": "21",
+      "email": "aman@gamil.com",
+      "course": "Dot Net",
+      "grade": "A+",
+      "Email": "aman@gamil.com"
+    },
+    {
+      "id": "306b",
+      "name": "neha",
+      "age": "21",
+      "email": "neha@gmai.com",
+      "course": "python",
+      "grade": "B+",
+      "Email": "neha@gmai.com"
+    },
+    {
+      "name": "Kanhaiya Kumar Giri",
+      "age": "18",
+      "email": "aman111@gmail.com",
+      "course": "bba",
+      "grade": "a",
+      "id": "80d8"
+    }
+  ]
+}
